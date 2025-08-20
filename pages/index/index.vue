@@ -1,51 +1,44 @@
 <template>
-	<view class="box" hover-class="box-hover" hover-stay-time="40">
-		<view class="inner" hover-class="inner-hover" hover-stop-propagation>内部元素</view>
-	</view>
-	
-	<view>----</view>
-	
-	<scroll-view scroll-y class="scroll-view">
-		<view>子元素</view>
-		<view>子元素</view>
-		<view>子元素</view>
-		<view>子元素</view>
-		<view>子元素</view>
-		<view>子元素</view>
-		<view>子元素</view>
-		<view>子元素</view>
-		<view>子元素</view>
-		<view>子元素</view>
-		<view>子元素</view>
-		<view>子元素</view>
-		<view>子元素</view>
+	<scroll-view scroll-x class="scroll-view">
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
+		<view class="box">子元素</view>
 	</scroll-view>
 </template>
 
 <script setup>
 </script>
 
-<style>
-	.box {
-		width: 200px;
-		height: 200px;
-		background: #ccc;
-	}
-	.box-hover {
-		background: orange;
-		width: 300px;
-	}
-	.inner {
-		width: 100px;
-		height: 100px;
-		background: red;
-	}
-	.inner-hover {
-		background: greenyellow;
-	}
+<style lang="scss">
 	.scroll-view {
 		width: 80%;
 		height: 220px;
 		border:1px solid red;
+		white-space: nowrap;
+		
+		.box {
+			width: 100px;
+			height: 100px;
+			background: green;
+			display: inline-block;
+			margin: 5px;
+		}
 	}
 </style>
