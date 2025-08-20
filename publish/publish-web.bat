@@ -1,0 +1,1 @@
+scp -r unpackage/dist/build/web/* kasicass@47.121.137.193:/home/kasicass/uniapp-test-web
